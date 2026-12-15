@@ -1,0 +1,27 @@
+Alle Dateien unverändert gemeinsam auf einem statischen HTTPS-Webserver bereitstellen (z. B. schulischer Webspace). Auf Android die HTTPS-Adresse in Chrome öffnen, Menü ⋮ > Zum Startbildschirm hinzufügen bzw. App installieren. Vor dem Einsatz im Flugmodus neu öffnen und Probedaten samt CSV-Export testen. Keine Prüfungsdaten werden an den Server übertragen. Browserdaten nicht löschen. Die ZIP-Datei selbst ist keine installierbare Android-App. Eine lokale Alternative ist ein HTTP-Server direkt auf dem Android-Gerät über localhost, sofern der Browser Service Worker dort unterstützt.
+
+Version 4: Die vollständige Bedienungshilfe ist über „? Hilfe & Anleitung“ direkt in der App verfügbar.
+
+Version 11: Schlagarten-Buttons mit schematischen Flugkurven; eigene Schlagarten bleiben Textbuttons.
+
+Version 12: Spielanalyse > Spielbericht als PDF / Drucken. Im Systemdialog PDF speichern oder teilen, soweit erlaubt. Offline ohne externe Bibliothek.
+
+Version 13: A/X vor Landepunkt wählen; kein Doppeltipp. Speicher/Offline-Dialog mit Sicherung, Import, Teilen und Kopieren. HTTPS-Bereitstellung mit allen Dateien erforderlich für PWA. Vor Unterricht Flugmodus und Wiederöffnung testen. PDF über Druckfunktion.
+
+Version 14: Bewertung im fünften Reiter, Maximalpunkte und Gewichte einstellbar. Aufschläge automatisch nach 14 Versuchen; übrige Kriterien manuell mit Beobachtungsdaten. PDF über Druckdialog, CSV und Sicherung enthalten Bewertungen.
+
+Version 18: Unverbindliche Raumausnutzungs-Empfehlung im Einzel bei ausreichenden Daten; Übernahme nur per Klick. Technik und Schlagentscheidung mit Beobachtungshinweisen. Schwellen sind nicht wissenschaftlich validiert.
+
+V17: Raumabdeckung: 50 % Rückschlagquote (ab 10 Situationen), 50 % Position per Klick. Raumausnutzung und Schlagentscheidung je 2 Punkte als Standard. Bestehende eigene Maximalwerte bleiben erhalten.
+
+V17: Raumabdeckung 50/25/25 Prozent; Teilgewichte einstellbar. Rückschlagkarte in Analyse und PDF. Bestehende Bewertungen bleiben unverändert.
+
+Version 19: kompakter Spielbericht, überarbeitete Schlagkurven.
+
+Version 21: neue Schlagreihenfolge, Schlagarten verwalten. Bestehende Clear/Lob-Zählungen werden umbenannt; entfernte Schlagarten bleiben in Berichten erhalten.
+
+Version 24: Ursprünglicher App-Name wiederhergestellt; Schlagartenverwaltung und Layout bleiben unverändert.
+
+Version 28: PDF-Statistik mit gemeinsamer Wertespalte und abwechselnd hellblauen Zeilen.
+
+Version 29: Kompakte PDF-Bewertungstabelle, rechtsbündige Prüfungssumme und Gesamtergebnis.
