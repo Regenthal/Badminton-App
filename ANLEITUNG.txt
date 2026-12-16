@@ -25,3 +25,5 @@ Version 24: Ursprünglicher App-Name wiederhergestellt; Schlagartenverwaltung un
 Version 28: PDF-Statistik mit gemeinsamer Wertespalte und abwechselnd hellblauen Zeilen.
 
 Version 29: Kompakte PDF-Bewertungstabelle, rechtsbündige Prüfungssumme und Gesamtergebnis.
+
+Version 34: Sprachkorrekturen auf allen fünf Seiten; Offline-Cache und Versionsanzeige synchronisiert.
