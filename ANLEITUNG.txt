@@ -1,29 +1,65 @@
-Alle Dateien unverändert gemeinsam auf einem statischen HTTPS-Webserver bereitstellen (z. B. schulischer Webspace). Auf Android die HTTPS-Adresse in Chrome öffnen, Menü ⋮ > Zum Startbildschirm hinzufügen bzw. App installieren. Vor dem Einsatz im Flugmodus neu öffnen und Probedaten samt CSV-Export testen. Keine Prüfungsdaten werden an den Server übertragen. Browserdaten nicht löschen. Die ZIP-Datei selbst ist keine installierbare Android-App. Eine lokale Alternative ist ein HTTP-Server direkt auf dem Android-Gerät über localhost, sofern der Browser Service Worker dort unterstützt.
+BADMINTON | PRÜFUNGSSTUDIO V3.5
+André Regenthal
 
-Version 4: Die vollständige Bedienungshilfe ist über „? Hilfe & Anleitung“ direkt in der App verfügbar.
+EINE APP – ZWEI ARBEITSBEREICHE
+Lehrkraft: offizielle Bewertung und Freigabe auf vertrauenswürdigem eigenem Gerät.
+Schülerbeobachtung: eigene Spiele, Aufschlagserien, Selbst- und Mitschülerbewertung,
+Lernentwicklung, PDF und CSV. Eigene Daten sind von Lehrerberichten getrennt.
+Ein lokaler Lehrkraft-PIN (HTTPS/localhost) ist nur Oberflächenschutz, keine
+Verschlüsselung. Niemals vertrauliche Lehrerdaten auf Schülergeräten anlegen.
 
-Version 11: Schlagarten-Buttons mit schematischen Flugkurven; eigene Schlagarten bleiben Textbuttons.
+VERWENDUNG
+- Einzelne HTML-Datei am Laptop öffnen; vor Unterricht Ablage und Druck testen.
+- GitHub-PWA-ZIP vollständig entpacken (index.html, manifest, sw, Icons und
+  .nojekyll) und auf GitHub Pages im selben Verzeichnis bereitstellen.
+  HTTPS-Adresse vor dem Unterricht auf jedem Gerät öffnen, neu laden und
+  im Flugmodus erneut öffnen. Wenn erlaubt zum Home-Bildschirm hinzufügen.
+- PWA-LAN-ZIP vollständig am zentralen Laptop entpacken. Python 3.9 oder
+  neuer erforderlich. START-Mac-Linux.command / START-Windows.bat starten
+  oder im entpackten Ordner: python3 server.py
+  Lehrergerät: http://localhost:8081/ (alternativ 127.0.0.1:8081).
+  Schülergeräte: angezeigte WLAN-Adresse des Laptops:8081.
+  Gleiches lokales WLAN, keine SIM oder Internet nötig.
+  Ein LAN-Gerät über HTTP benötigt den laufenden Server; auf verwalteten
+  iPads ist eine Offline-PWA-Installation über die lokale HTTP-IP ggf. nicht
+  möglich. Beim Verbindungsverlust nicht die bereits geöffnete App schließen.
+  Die GitHub-Seite überträgt NICHT automatisch an den lokalen Server.
 
-Version 12: Spielanalyse > Spielbericht als PDF / Drucken. Im Systemdialog PDF speichern oder teilen, soweit erlaubt. Offline ohne externe Bibliothek.
+V3.4 -> V3.5
+Vor dem Wechsel eine vollständige JSON-Sicherung exportieren. V3.5 verwendet
+getrennte lokale Arbeitsbereiche. V3.4-Daten auf derselben Webadresse einmalig
+übernehmen; auf anderer Adresse alte JSON-Sicherung im gewünschten Bereich
+importieren. Die alte lokale Ablage bleibt bestehen. QR-Übertragung bewusst
+nicht vorgesehen. PDF und CSV sind Auswertungen, keine Vollsicherung.
 
-Version 13: A/X vor Landepunkt wählen; kein Doppeltipp. Speicher/Offline-Dialog mit Sicherung, Import, Teilen und Kopieren. HTTPS-Bereitstellung mit allen Dateien erforderlich für PWA. Vor Unterricht Flugmodus und Wiederöffnung testen. PDF über Druckfunktion.
+LERNENTWICKLUNG
+Aufschlagserie vor neuen Versuchen speichern; im Reiter Bewertung Ausgangs-
+und Vergleichsspiele bzw. Serien wählen. Nur Einzelraumdaten, vollständige
+Aufschlagkategorien und genügend Rückschlagsituationen vergleichen.
+Empfehlung nicht validiert; vorhandenes Lernzuwachs-Kriterium wird erst
+bei ausdrücklicher Übernahme geändert. Hohes gehaltenes Niveau wird anerkannt.
+Lehrkraft beurteilt die Vergleichbarkeit und entscheidet über offizielle Noten.
 
-Version 14: Bewertung im fünften Reiter, Maximalpunkte und Gewichte einstellbar. Aufschläge automatisch nach 14 Versuchen; übrige Kriterien manuell mit Beobachtungsdaten. PDF über Druckdialog, CSV und Sicherung enthalten Bewertungen.
+AUSTAUSCH
+Schüler: Person wählen, Beobachtung als JSON exportieren/teilen oder im LAN senden.
+Lehrkraft: JSON importieren bzw. LAN-Meldungen abrufen, Personen zuordnen,
+bewusst übernehmen. Schülerbewertungen bleiben getrennt. Importierte Spiele
+werden nicht automatisch in Prüfungsauswahl übernommen. Identisches Spiel
+desselben Geräts wird übersprungen. Aufschlagserien separat übernehmen.
+LAN: Server-PIN am zentralen Laptop eingeben, Zugang je Person erstellen.
+Nur den betreffenden SuS ihren Code mitteilen. Bericht mit Noten, Bemerkungen
+und Lernvergleich ausdrücklich für diesen Zugang freigeben. Schüler ruft
+freigegebene Berichte in Austausch ab. Offene Meldungen bleiben bis zur
+Bestätigung gespeichert, sofern Browserspeicher verfügbar ist.
 
-Version 18: Unverbindliche Raumausnutzungs-Empfehlung im Einzel bei ausreichenden Daten; Übernahme nur per Klick. Technik und Schlagentscheidung mit Beobachtungshinweisen. Schwellen sind nicht wissenschaftlich validiert.
-
-V17: Raumabdeckung: 50 % Rückschlagquote (ab 10 Situationen), 50 % Position per Klick. Raumausnutzung und Schlagentscheidung je 2 Punkte als Standard. Bestehende eigene Maximalwerte bleiben erhalten.
-
-V17: Raumabdeckung 50/25/25 Prozent; Teilgewichte einstellbar. Rückschlagkarte in Analyse und PDF. Bestehende Bewertungen bleiben unverändert.
-
-Version 19: kompakter Spielbericht, überarbeitete Schlagkurven.
-
-Version 21: neue Schlagreihenfolge, Schlagarten verwalten. Bestehende Clear/Lob-Zählungen werden umbenannt; entfernte Schlagarten bleiben in Berichten erhalten.
-
-Version 24: Ursprünglicher App-Name wiederhergestellt; Schlagartenverwaltung und Layout bleiben unverändert.
-
-Version 28: PDF-Statistik mit gemeinsamer Wertespalte und abwechselnd hellblauen Zeilen.
-
-Version 29: Kompakte PDF-Bewertungstabelle, rechtsbündige Prüfungssumme und Gesamtergebnis.
-
-Version 34: Sprachkorrekturen auf allen fünf Seiten; Offline-Cache und Versionsanzeige synchronisiert.
+DATENSCHUTZ UND TEST
+LAN über lokales HTTP ist nicht verschlüsselt: Nur vertrautes, isoliertes WLAN
+und nach Absprache mit Schul-IT; keine Portweiterleitung. Bei unklarer
+Netzsicherheit keine vertraulichen Lehrerbewertungen freigeben.
+Der Server speichert Meldungen und Freigaben lokal in badminton-relay-local.json.
+Diese Datei niemals mit dem GitHub-Paket hochladen. Nach Datensicherung und
+Bestätigung aller Meldungen können Serverdaten in der Leitung gelöscht werden.
+Offline-Neustart, Spieltipp, Druck/PDF, JSON, Übertragung und Freigabe mit
+Probedaten auf den verwalteten iPads testen. Die automatisierten Tests
+ersetzen keinen praktischen Safari-/Gerätetest. Weitere Anleitungen als PDF
+und Word separat im Anleitungen-ZIP.
