@@ -1,65 +1,101 @@
-BADMINTON | PRÜFUNGSSTUDIO V3.5
+BADMINTON | PRÜFUNGSSTUDIO V3.6
 André Regenthal
 
-EINE APP – ZWEI ARBEITSBEREICHE
-Lehrkraft: offizielle Bewertung und Freigabe auf vertrauenswürdigem eigenem Gerät.
-Schülerbeobachtung: eigene Spiele, Aufschlagserien, Selbst- und Mitschülerbewertung,
-Lernentwicklung, PDF und CSV. Eigene Daten sind von Lehrerberichten getrennt.
-Ein lokaler Lehrkraft-PIN (HTTPS/localhost) ist nur Oberflächenschutz, keine
-Verschlüsselung. Niemals vertrauliche Lehrerdaten auf Schülergeräten anlegen.
+EMPFOHLENER EINSATZ
+Eine App, zwei getrennte lokale Arbeitsbereiche: Lehrkraft und
+Schülerbeobachtung. Die App funktioniert grundsätzlich ohne Server,
+Router, Internet, SIM oder QR-Code. Alle Arbeitsdaten verbleiben
+im Browser des jeweiligen Geräts. Dateien werden nur auf ausdrückliche
+Aktion hin exportiert und anschließend über einen selbst gewählten Weg geteilt.
 
-VERWENDUNG
-- Einzelne HTML-Datei am Laptop öffnen; vor Unterricht Ablage und Druck testen.
-- GitHub-PWA-ZIP vollständig entpacken (index.html, manifest, sw, Icons und
-  .nojekyll) und auf GitHub Pages im selben Verzeichnis bereitstellen.
-  HTTPS-Adresse vor dem Unterricht auf jedem Gerät öffnen, neu laden und
-  im Flugmodus erneut öffnen. Wenn erlaubt zum Home-Bildschirm hinzufügen.
-- PWA-LAN-ZIP vollständig am zentralen Laptop entpacken. Python 3.9 oder
-  neuer erforderlich. START-Mac-Linux.command / START-Windows.bat starten
-  oder im entpackten Ordner: python3 server.py
-  Lehrergerät: http://localhost:8081/ (alternativ 127.0.0.1:8081).
-  Schülergeräte: angezeigte WLAN-Adresse des Laptops:8081.
-  Gleiches lokales WLAN, keine SIM oder Internet nötig.
-  Ein LAN-Gerät über HTTP benötigt den laufenden Server; auf verwalteten
-  iPads ist eine Offline-PWA-Installation über die lokale HTTP-IP ggf. nicht
-  möglich. Beim Verbindungsverlust nicht die bereits geöffnete App schließen.
-  Die GitHub-Seite überträgt NICHT automatisch an den lokalen Server.
+V3.5 -> V3.6 / GITHUB
+1. Vor dem Update in V3.5 für jeden benutzten Arbeitsbereich eine vollständige
+   JSON-Sicherung herunterladen. Sicherstellen, dass die Datei tatsächlich
+   vorhanden ist. Private Sicherungen nicht auf GitHub hochladen.
+2. ZIP vollständig entpacken; alle enthaltenen Programmdateien im bisherigen
+   GitHub-Pages-Verzeichnis ersetzen. Dieselbe Adresse beibehalten.
+3. Online neu öffnen und ggf. erneut laden. V3.6 unten kontrollieren. Die
+   getrennten lokalen V3.5-Arbeitsbereiche werden weiterverwendet.
+4. Vor der Sporthalle mit ausgeschaltetem Internet den Neustart testen.
+   Die App kann den Cache-Status prüfen; ein erfolgreicher Flugmodus-Test
+   ist verlässlicher als eine bloße Anzeige. Auf verwalteten Schul-iPads
+   ggf. Safari statt des Home-Bildschirm-Symbols verwenden.
+5. Einzelne HTML-Datei: direkt am Laptop öffnen; der LocalStorage-Zugriff
+   für lokale Dateien hängt vom Browser ab. Vor dem Einsatz testen.
+   Andere Web-Adresse, anderes Gerät oder ein anderer Browser bedeutet
+   getrennten Browserspeicher. Bei Bedarf Sicherung importieren.
 
-V3.4 -> V3.5
-Vor dem Wechsel eine vollständige JSON-Sicherung exportieren. V3.5 verwendet
-getrennte lokale Arbeitsbereiche. V3.4-Daten auf derselben Webadresse einmalig
-übernehmen; auf anderer Adresse alte JSON-Sicherung im gewünschten Bereich
-importieren. Die alte lokale Ablage bleibt bestehen. QR-Übertragung bewusst
-nicht vorgesehen. PDF und CSV sind Auswertungen, keine Vollsicherung.
+SCHÜLERBEOBACHTUNG: DATEN WEITERGEBEN
+1. Arbeitsbereich Schülerbeobachtung wählen, Namen hinzufügen,
+   Beobachtername eintragen. Im Spiel Training oder Prüfung wählen.
+2. Spiel beobachten, ggf. Aufschlagversuche und eigene Bewertung erfassen.
+   Rückgängig bleibt unten erreichbar. Zwischenanalyse behält das Spiel
+   offen. Spiel beenden speichert es und öffnet die Analyse.
+3. Im Reiter Austausch die gewünschten Spiele und/oder Aufschlagserien
+   einzeln ankreuzen. Optional auch die angezeigte Selbst-/Mitschülerbewertung
+   auswählen. Filterwechsel setzt die Auswahl zurück.
+   Bei Spielbeobachtungen werden die Namen und Daten aller Mitspielenden
+   des gewählten Spiels benötigt. Andere Teilnehmer und Spiele werden nicht
+   mit exportiert. Es wird keine Lehrerbewertung als Beobachtung exportiert.
+4. JSON herunterladen oder Datei teilen. Der Teilen-Dialog des Geräts kann
+   je nach Browser, System und Schul-IT verfügbare Anwendungen anzeigen.
+   Falls keine Dateifreigabe unterstützt wird, Download verwenden.
+   Teams, OneDrive und Schul-E-Mail benötigen für die eigentliche Übertragung
+   eine Internetverbindung. Bei AirDrop müssen WLAN und Bluetooth auf
+   beiden Apple-Geräten aktiv sein und die Schul-IT muss es erlauben.
+   AirDrop kann in der Nähe ohne Router/Internet funktionieren; auf
+   Schul-iPads muss das praktisch geprüft werden.
+5. Datei an die Lehrkraft senden. Nicht löschen, solange die Lehrkraft den
+   erfolgreichen Empfang und Import nicht bestätigt hat.
+   Bei eingeschränkten Schulgeräten ggf. in den erlaubten OneDrive-Ordner
+   speichern; bei fehlender Verbindung später übertragen. Wenn das Gerät
+   weder Dateiablage noch Teilen erlaubt: zentrale Erfassung verwenden.
+
+LEHRKRAFT: MEHRERE DATEIEN IMPORTIEREN
+1. Auf dem eigenen vertrauenswürdigen Gerät den Lehrkraftbereich öffnen.
+   Im Reiter Austausch mehrere JSON-Dateien auswählen (bis zu 100 auf einmal,
+   max. 20 MB je Datei). Inhalte werden lokal gelesen.
+2. Jede Datei prüfen. Eindeutige Namensübereinstimmungen werden vorgeschlagen.
+   Bei gleichen Namen manuell zuordnen. Neue Teilnehmer bewusst anlegen.
+   Die Zuordnung desselben Quellgeräts und Teilnehmer-ID wird gespeichert.
+3. Gleiche Spiel-/Serien-ID desselben Quellgeräts und identischer Inhalt:
+   Duplikat überspringen. Abweichende Inhalte derselben ID werden markiert,
+   standardmäßig übersprungen; optional als separate Fassung übernehmen.
+   Beobachtungen verschiedener Geräte bleiben unabhängig. Die App kann
+   nicht sicher erkennen, ob zwei SuS dasselbe reale Spiel beobachtet haben.
+   Solche Beobachtungen nicht versehentlich doppelt in die Bewertung nehmen.
+4. Übernehmen. Lehrerbewertungen, Bemerkungen und laufende Aufschlagwerte
+   bleiben erhalten. Importierte Aufschlagserien stehen im Verlauf.
+   Schülerbewertungen werden gesondert angezeigt; sie werden nicht zu
+   Lehrernoten. Bereits ausgewählte Spiele bleiben ausgewählt; neue Spiele
+   sind erst nach eigener Auswahl Teil der Bewertung.
+5. In Bewertung die Quelle (eigene / Schüler / alle) sowie die
+   Spielauswahl (Training, Prüfung, alle, letzte, einzeln) wählen.
+6. Im Spielarchiv nach Person, Zweck, Quelle und Datum suchen und einzelne
+   Spiele bei Bedarf löschen. Importierte Spiele sind in der Spielbeobachtung
+   schreibgeschützt. Die Originaldatei bleibt unverändert.
+7. Eine vollständige private Datensicherung auf dem Lehrkraftgerät erstellen.
 
 LERNENTWICKLUNG
-Aufschlagserie vor neuen Versuchen speichern; im Reiter Bewertung Ausgangs-
-und Vergleichsspiele bzw. Serien wählen. Nur Einzelraumdaten, vollständige
-Aufschlagkategorien und genügend Rückschlagsituationen vergleichen.
-Empfehlung nicht validiert; vorhandenes Lernzuwachs-Kriterium wird erst
-bei ausdrücklicher Übernahme geändert. Hohes gehaltenes Niveau wird anerkannt.
-Lehrkraft beurteilt die Vergleichbarkeit und entscheidet über offizielle Noten.
+In der Aufschlagprüfung Serien sichern und ggf. neue Serie beginnen.
+In Bewertung Ausgangs- und Vergleichsdaten wählen. Zusätzlich zeigt die
+App die Reihenfolge ausreichend beobachteter Werte im Verlauf; separate
+PDF-Druckausgabe möglich. Die bisherige datenbasierte Empfehlung ist eine
+Orientierung, keine automatisch festgelegte Note. Bei Doppel gibt es keine
+individuelle Raumleistung aus gemeinsamen Platzierungsdaten. Unvollständige
+Serien/zu kleine Datenmengen erscheinen nicht als belastbare Messwerte.
+Bei importierten Versuchen erst prüfen, bevor eine Serie als aktuelle
+Aufschlagprüfung übernommen wird.
 
-AUSTAUSCH
-Schüler: Person wählen, Beobachtung als JSON exportieren/teilen oder im LAN senden.
-Lehrkraft: JSON importieren bzw. LAN-Meldungen abrufen, Personen zuordnen,
-bewusst übernehmen. Schülerbewertungen bleiben getrennt. Importierte Spiele
-werden nicht automatisch in Prüfungsauswahl übernommen. Identisches Spiel
-desselben Geräts wird übersprungen. Aufschlagserien separat übernehmen.
-LAN: Server-PIN am zentralen Laptop eingeben, Zugang je Person erstellen.
-Nur den betreffenden SuS ihren Code mitteilen. Bericht mit Noten, Bemerkungen
-und Lernvergleich ausdrücklich für diesen Zugang freigeben. Schüler ruft
-freigegebene Berichte in Austausch ab. Offene Meldungen bleiben bis zur
-Bestätigung gespeichert, sofern Browserspeicher verfügbar ist.
-
-DATENSCHUTZ UND TEST
-LAN über lokales HTTP ist nicht verschlüsselt: Nur vertrautes, isoliertes WLAN
-und nach Absprache mit Schul-IT; keine Portweiterleitung. Bei unklarer
-Netzsicherheit keine vertraulichen Lehrerbewertungen freigeben.
-Der Server speichert Meldungen und Freigaben lokal in badminton-relay-local.json.
-Diese Datei niemals mit dem GitHub-Paket hochladen. Nach Datensicherung und
-Bestätigung aller Meldungen können Serverdaten in der Leitung gelöscht werden.
-Offline-Neustart, Spieltipp, Druck/PDF, JSON, Übertragung und Freigabe mit
-Probedaten auf den verwalteten iPads testen. Die automatisierten Tests
-ersetzen keinen praktischen Safari-/Gerätetest. Weitere Anleitungen als PDF
-und Word separat im Anleitungen-ZIP.
+DATENSCHUTZ UND SICHERUNG
+V3.6 baut keine LAN-Verbindung auf und sendet keine Daten automatisch an
+einen Server. Das V3.5-LAN-Paket wird durch dieses reine Datei-Modell nicht
+aktualisiert. V3.5-Beobachtungsdateien und passende vollständige Backups
+können weiterhin eingelesen werden. Lehrer- und Schülerbereich sind lokal
+getrennt; ein optionaler PIN ist nur Zugriffsschutz für die Oberfläche, keine
+Verschlüsselung. Lehrerdaten nicht auf gemeinsam benutzten Schülergeräten
+erfassen. Die vollständige Datensicherung ist privat; niemals an andere SuS
+oder öffentlich weitergeben. Bei einer älteren Sicherung ohne Arbeitsbereich
+vor Import ausdrücklich prüfen, zu wem sie gehört. Ein neuer Dateiexport
+wird niemals automatisch an Teams/OneDrive versandt. Noten bei Bedarf
+gezielt als PDF über schulisch zugelassene Wege weitergeben.

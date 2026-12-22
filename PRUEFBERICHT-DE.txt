@@ -1,0 +1,49 @@
+BADMINTON | PRÜFUNGSSTUDIO V3.6 – PRÜFBERICHT
+22. Dezember 2026
+
+Neue Funktionen
+- Kompakte flache Navigation, grüne Kopfleiste, konsistente Tabellen und
+  feste Bedienleiste für Rückgängig, Zwischenanalyse und Spiel beenden.
+- Dateiaustausch ohne LAN-Server. Selektive Spiele, Aufschlagserien und
+  optionale Schülerbewertungen. Download und, sofern unterstützt, Teilen.
+- Lehrkraft: Mehrfachdateiauswahl, lokale Prüfung, Teilnehmerzuordnung,
+  Wiedererkennung von Quellen, Duplikaten und abweichenden Fassungen.
+- Beobachtungsquellen für Bewertung getrennt von Spielart und Auswahl.
+  Neue Beobachtungen verändern keine Lehrernoten und werden nicht
+  ungefragt in die bisherige Bewertungsgrundlage einbezogen.
+- Spielarchiv, Schulbeispiel, chronologischer Lernverlauf und separate
+  Druckausgabe des Verlaufs, Hilfe in vier Sprachen.
+- V3.5-Arbeitsbereiche bleiben erhalten; PWA-Cache-Schlüssel aktualisiert.
+
+Automatisierte Prüfungen in Node.js (JavaScript-VM)
+- Erster Start, Lehrer-/Schüler-Arbeitsbereiche, bestehende Daten getrennt.
+- Auswahl einzelner Spiele, Nicht-Export unbeteiligter Teilnehmer und
+  nicht ausgewählter Bewertungen; optionale Schülerbewertung.
+- Export und Import mehrerer Dateien, Namenszuordnung, vergangene
+  Aufschlagserien, Duplikate, abweichende Fassungen (überspringen und
+  separate Übernahme), bestehende Lehrerbewertungen, Bemerkungen und
+  aktuelle Aufschlagwerte unverändert.
+- Abweisung falscher Dateitypen, manipulierter Markierungswerte und
+  Lehrerdateien im Schülerbereich. Kompatible V3.5-JSON-Dateien und Backups.
+- Bewertungen nach Beobachtungsquelle, 14 Versuche/beste 10, Lernentwicklung.
+- Einzel: gültige Aufschlaglandung ohne Ass, automatischer Ballwechsel,
+  Fehler im Aus, Punktzählung, Rückgängig.
+- Doppel: hintere Aufschlaglinie, Ass, automatische Punktwertung.
+- Vier Sprachumschaltungen, Spielabschluss, untere Bedienleiste.
+- Syntaktische Prüfung sämtlicher JavaScript-Blöcke und Paketintegrität.
+
+Noch offen: physische Praxistests
+- Kein ausführbarer Chromium-Browser in der lokalen Testumgebung;
+  keine echte visuelle oder Touch-Prüfung auf iPad/Android/Mac.
+- Native Tastaturfokus-Reihenfolge, Teilen-Dialog inkl. AirDrop, tatsächlicher
+  Download in Schul-OneDrive, Offline-Neustart und PDF-Seitenumbrüche
+  müssen auf den jeweiligen Schulgeräten praktisch geprüft werden.
+- Die App erkennt Duplikate anhand Geräte-/Beobachtungs-ID und Inhalt,
+  nicht anhand des realen Spiels. Unterschiedliche Geräteaufzeichnungen
+  desselben Spiels bedürfen der fachlichen Auswahl.
+- JSON-Daten sind nicht kryptografisch signiert; Quelle und Messqualität
+  müssen von der Lehrkraft überprüft werden. Kein automatischer Notenimport.
+- Die Oberfläche und Hilfe wurden erweitert; echte Sprach-/Layoutprüfung
+  aller vier Sprachen im Browser bleibt offen.
+- Ein Server ist in V3.6 nicht enthalten. GitHub wird nicht automatisch
+  aktualisiert. Vor dem Wechsel vollständige Sicherung erstellen.
