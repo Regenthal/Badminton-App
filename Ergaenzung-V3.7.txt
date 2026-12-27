@@ -1,0 +1,56 @@
+Badminton V3.7
+Ergänzung zur Bedienungsanleitung · DE
+
+Schlagfolgen
+Während des Ballwechsels wie bisher die Ballpositionen tippen. Nach dem Punkt in der unteren Leiste Schlagfolge zuordnen wählen. Die nummerierte Ballkarte zeigt die Positionen dieses Ballwechsels; im Auswahlfeld kann man auch frühere Punkte ansehen. Wähle die tatsächlich beobachteten Schlagarten. Bei bereits gezählten Schlägen das Kästchen zum Mitzählen leer lassen. Wenn nur die Position erfasst wurde, kann der Schlag zusätzlich gezählt werden. Im Doppel ggf. die Person auswählen oder unbekannt lassen.
+
+Mögliche Schlagart
+Ballpositionen zuerst erfassen. Danach beobachtete Schlagart wählen. Vorschläge aus der Ballkarte sind keine Messung des Treffpunkts; unklare Schläge offen lassen.
+
+Schlagfolgen · Lernentwicklung
+In Spielanalyse erscheinen zugeordnete Schläge, mögliche Schlagpaare und häufige Folgen. Beispiel: Drop – gegnerischer Rückschlag – Clear ergibt die Folge Drop → Clear. Nicht zugeordnete Schläge werden nicht übersprungen. Die Wechselquote erscheint ab fünf klassifizierten Paaren. Ausgewählte Einzelspiele im Bereich Lernentwicklung liefern einen Ausgangs-/Vergleichswert; die Lehrkraft bewertet die Passung. PDF und CSV enthalten die ergänzende Übersicht; Schüler-JSON enthält die Zuordnungen. Lehrkraft importiert wie bisher und ordnet Teilnehmer zu; Notizen und Noten bleiben privat. Mehr Variation ist nicht automatisch besser. Prüfe, ob die beobachteten Folgen zur Spielsituation passen. Keine automatische Zusatznote.
+
+Aktualisierung und Datensicherung
+Vor dem Update die vollständige lokale JSON-Sicherung jedes Arbeitsbereichs erstellen. Die GitHub-PWA im gleichen Repository aktualisieren; danach online neu laden, V3.7 kontrollieren und den Offlinebetrieb testen. Kein LAN-Server erforderlich. Schüler teilen nur ausgewählte Beobachtungen, niemals die Lehrkraft-Sicherung. Frühere V3.6-Spiele bleiben erhalten; fehlende Schlagzuordnungen werden nicht nachträglich erfunden.
+Badminton V3.7
+Complemento ao manual · PT-BR
+
+Sequências de rebates
+Durante o rali, toque nas posições da peteca como antes. Após o ponto, selecione Associar sequência de rebates na barra inferior. O mapa numerado mostra as posições desse rali; o seletor permite rever pontos anteriores. Escolha os tipos de rebate realmente observados. Se já foram contados, não marque a caixa para contar novamente. Se só a posição foi registrada, você pode contar o rebate adicionalmente. Em duplas, selecione a pessoa ou deixe desconhecida.
+
+Possível tipo de rebate
+Registre primeiro as posições da peteca. Depois escolha o tipo de rebate observado. Sugestões do mapa não medem o ponto de contato; deixe rebates incertos sem classificação.
+
+Sequências de rebates · evolução da aprendizagem
+Na análise aparecem os rebates classificados, os pares possíveis e as sequências frequentes. Exemplo: drop – rebate adversário – clear gera drop → clear. Rebates não classificados não são ignorados para formar pares. A taxa aparece a partir de cinco pares classificados. Jogos de simples selecionados para a evolução permitem comparar início e fim; o professor avalia a adequação. PDF e CSV incluem o resumo; JSON do aluno contém as associações. O professor importa e associa participantes; notas e comentários permanecem privados. Mais variação não é automaticamente melhor. Avalie se as sequências observadas são adequadas à situação de jogo. Sem nota adicional automática.
+
+Atualização e backup
+Antes da atualização, faça backup JSON completo de cada área de trabalho. Atualize a PWA no mesmo repositório GitHub; recarregue online, confira a V3.7 e teste offline. Não precisa de servidor LAN. Alunos enviam apenas observações selecionadas, nunca o backup do professor. Jogos da V3.6 são preservados; associações ausentes não são inventadas.
+Badminton V3.7
+Complément au manuel · FR
+
+Séquences de frappes
+Pendant l’échange, touchez les positions du volant comme auparavant. Après le point, choisissez Associer les frappes dans la barre inférieure. La carte numérotée montre les positions de cet échange ; le sélecteur permet de revoir les points précédents. Choisissez les frappes réellement observées. Ne cochez pas le comptage si la frappe a déjà été comptée. Si seule la position est enregistrée, vous pouvez aussi compter la frappe. En double, sélectionnez le joueur ou laissez-le inconnu.
+
+Type de frappe possible
+Saisissez d’abord les positions du volant. Sélectionnez ensuite la frappe observée. Les suggestions de la carte ne mesurent pas le point d’impact ; laissez les frappes incertaines non classées.
+
+Séquences de frappes · progression
+L’analyse montre les frappes classées, les paires possibles et les séquences fréquentes. Exemple : amorti – frappe adverse – dégagement donne amorti → dégagement. Les frappes non classées ne sont pas sautées pour former les paires. Le taux de variation apparaît à partir de cinq paires classées. Les simples sélectionnés permettent une comparaison de progression ; l’enseignant juge la pertinence. PDF et CSV contiennent le résumé ; le JSON élève contient les attributions. L’enseignant importe et associe les participants ; notes et commentaires restent privés. Plus de variation n’est pas automatiquement préférable. Vérifiez si les séquences observées conviennent à la situation. Aucune note supplémentaire automatique.
+
+Mise à jour et sauvegarde
+Avant la mise à jour, sauvegardez chaque espace de travail en JSON. Actualisez la PWA dans le même dépôt GitHub ; rechargez en ligne, vérifiez V3.7 et testez hors ligne. Aucun serveur LAN nécessaire. Les élèves ne partagent que les observations sélectionnées, jamais la sauvegarde enseignant. Les matchs V3.6 sont conservés ; les frappes manquantes ne sont pas inventées.
+Badminton V3.7
+User guide supplement · EN-GB
+
+Shot sequences
+During the rally, tap the shuttle positions as before. After the point, choose Assign shot sequence in the bottom bar. The numbered map shows that rally’s positions; the selector lets you review previous points. Choose the shots you actually observed. Leave the counting box unticked for shots already counted. If only positions were recorded, you can count the shot as well. In doubles select the player or leave them unknown.
+
+Possible shot type
+Record shuttle positions first. Then select the observed shot type. Suggestions from the map do not measure the contact point; leave uncertain shots unclassified.
+
+Shot sequences · learning development
+Match analysis shows classified shots, potential pairs and frequent sequences. Example: drop – opponent return – clear produces drop → clear. Unclassified shots are not skipped to form pairs. The change rate appears from five classified pairs. Selected singles matches allow learning comparisons; the teacher judges suitability. PDF and CSV include the supplementary summary; student JSON carries assignments. The teacher imports and maps participants as before; grades and notes remain private. More variation is not automatically better. Consider whether the sequences suit the game situation. No automatic extra mark.
+
+Update and backup
+Before updating, make a complete JSON backup of each workspace. Update the GitHub PWA in the same repository; reload online, check V3.7 and test offline. No LAN server is required. Students share selected observations only, never the teacher backup. Existing V3.6 matches are preserved; missing shot assignments are not invented.
