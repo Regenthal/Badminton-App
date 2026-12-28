@@ -1,0 +1,72 @@
+Badminton-V3.8
+Ergänzung zur Bedienungsanleitung
+DE
+
+Aktualisieren
+Vor dem Update für jede Rolle/Arbeitsumgebung ein lokales JSON-Backup erstellen. GitHub: alle Webdateien aus dem ZIP im bisherigen Repository ersetzen. Online neu laden, V3.8 unten kontrollieren und Offlinebetrieb testen. Nie Lehrkraft-Backups oder Schülerdaten in GitHub hochladen.
+
+Schlagfolge und Ballkarte
+Wie in V3.7 während des Ballwechsels die Ballpositionen erfassen. Nach dem Punkt die Schlagarten tatsächlich zuordnen. Vorschläge aus der Karte sind keine sichere Klassifikation; wenn die Schlagart unbekannt ist, offen lassen. Bereits gezählte Schläge nicht nochmals zählen.
+
+Individuelle Trainingsempfehlung
+In Spielanalyse erscheinen Vorschläge für beide Personen eines Einzelspiels. In Lernentwicklung bei der Einzelbewertung beziehen sie sich auf die ausgewählten Spiele. Die Vorschläge werden aus beobachteten Rückschlägen, Zielzonen, klassifizierten Schlagarten und Folgen berechnet. Doppel-Teamdaten oder unklare Phasen werden nicht einer Einzelperson zugerechnet.
+
+Wie entsteht ein Vorschlag
+Ab mindestens zehn gültigen Rückschlägen kann eine Konzentration von mindestens 70 % in einem Drittel einen Zielzonen-Übungsimpuls auslösen. Ab zehn klassifizierten Rückschlägen wird auffällige Häufung einer Schlagart erkannt. Ab fünf belegten Paaren kann wenig Wechsel zu einer Entscheidungsübung führen. Ab zehn beobachteten Rückschlägen und mindestens drei Fehlern und einer Fehlerquote von mindestens 25 % wird eine ruhige Kontrollserie vorgeschlagen. Diese Schwellen sind praktische Orientierung, keine validierte Diagnose.
+
+Bewertung und Austausch
+Die Trainingsempfehlung ist kein Notenvorschlag und verändert keine Prüfungsnote. Die Lehrkraft beurteilt die Spielsituation und entscheidet. PDF-Einzelbericht bzw. Spielbericht enthält die Vorschläge. Schüler teilen weiterhin nur ausgewählte Beobachtungen als JSON über einen erlaubten Schulweg (z. B. Teams, OneDrive, E-Mail, AirDrop). Lehrkraft importiert und prüft Teilnehmerzuordnung; ihre Noten und Bemerkungen bleiben lokal.
+Badminton-V3.8
+Complemento ao manual
+PT-BR
+
+Atualizar
+Antes da atualização, faça backup JSON local por função/área. No GitHub, substitua todos os arquivos web do ZIP no repositório existente. Recarregue online, confira V3.8 e teste offline. Nunca publique backups do professor ou dados dos alunos no GitHub.
+
+Sequência e mapa
+Como na V3.7, registre posições da peteca durante o rali. Após o ponto, associe os golpes realmente observados. Sugestões do mapa não são classificações certas; deixe golpes incertos em branco. Não conte novamente golpes já contabilizados.
+
+Recomendação individual de treino
+Na análise aparecem sugestões para os dois jogadores de simples. Na evolução, na avaliação individual, referem-se aos jogos selecionados. São calculadas com devoluções observadas, zonas, golpes classificados e sequências. Dados coletivos de duplas ou fases incertas não são atribuídos a um indivíduo.
+
+Como surge uma sugestão
+Com pelo menos dez devoluções válidas, 70 % numa zona pode sugerir treino de alvos. Com dez devoluções classificadas, detecta-se predominância de um golpe. Com cinco pares classificados, pouca variação pode sugerir exercício de decisão. Com dez devoluções observadas e pelo menos três erros e 25 % de erros, sugere-se uma série de controle. Limiares práticos, não diagnósticos validados.
+
+Avaliação e compartilhamento
+Sugestões de treino não são notas e não alteram a nota de prova. O professor julga o jogo. PDF individual ou do jogo inclui sugestões. Alunos enviam somente observações selecionadas em JSON por meio escolar permitido (Teams, OneDrive, e-mail, AirDrop). Professor importa e confere participantes; suas notas e comentários ficam locais.
+Badminton-V3.8
+Complément au manuel
+FR
+
+Mettre à jour
+Avant la mise à jour, sauvegardez chaque rôle/espace en JSON local. GitHub : remplacez les fichiers web du ZIP dans le dépôt existant. Rechargez en ligne, vérifiez V3.8 et testez hors ligne. Ne publiez jamais de sauvegardes enseignant ni de données élèves sur GitHub.
+
+Séquences et carte
+Comme en V3.7, saisissez les positions du volant pendant l’échange. Après le point, associez les frappes réellement observées. Les suggestions de la carte ne sont pas certaines ; laissez les frappes incertaines vides. Ne recomptez pas les frappes déjà comptées.
+
+Conseil d’entraînement individuel
+Dans l’analyse du match, suggestions pour les deux joueurs de simple. Dans la progression de l’évaluation individuelle, elles portent sur les matchs choisis. Elles utilisent les retours observés, zones, frappes classées et séquences. Les données collectives de doubles et phases incertaines ne sont pas attribuées à un individu.
+
+Origine des suggestions
+À partir de dix retours valides, une concentration de 70 % dans un tiers peut suggérer des cibles. Dès dix retours classés, une frappe dominante est détectée. Dès cinq paires classées, peu de variation peut suggérer un exercice de décision. Dès dix retours observés, trois erreurs au moins et 25 % d’erreurs, une série de contrôle est proposée. Seuils pratiques, pas des diagnostics validés.
+
+Évaluation et échange
+Les conseils ne sont pas des notes et ne modifient pas la note d’examen. L’enseignant juge le jeu. Le PDF individuel ou du match contient les suggestions. Les élèves partagent seulement les observations choisies en JSON via un moyen scolaire autorisé (Teams, OneDrive, courriel, AirDrop). L’enseignant importe et vérifie les participants ; notes et commentaires restent locaux.
+Badminton-V3.8
+User guide supplement
+EN-GB
+
+Update
+Before updating, export a local JSON backup for each role/workspace. On GitHub replace all web files from the ZIP in the existing repository. Reload online, check V3.8 and test offline. Never publish teacher backups or pupil data on GitHub.
+
+Shot sequence and map
+As in V3.7, record shuttle positions during a rally. After the point, assign the actual observed shot types. Map hints are not reliable classifications; leave uncertain shots blank. Do not count shots twice.
+
+Individual training recommendation
+Match analysis shows suggestions for both singles players. In individual assessment, the learning development area uses the selected matches. Suggestions are based on observed returns, target zones, classified shot types and sequences. Doubles-team data and uncertain phases are not attributed to an individual.
+
+How a suggestion is generated
+From ten valid returns, at least 70% in one third may trigger a target-zone drill. From ten classified returns, a dominant shot type is detected. From five classified pairs, little variation may prompt a decision drill. From ten observed returns, at least three errors and a 25% error rate prompt a control series. These are practical thresholds, not validated diagnoses.
+
+Assessment and exchange
+Training suggestions are not grades and do not change examination grades. The teacher judges the game situation. Individual and match PDF reports include suggestions. Pupils share selected observations only as JSON through an authorised school channel (Teams, OneDrive, email, AirDrop). Teacher imports and checks participant mapping; teacher grades and notes stay local.

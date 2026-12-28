@@ -1,4 +1,4 @@
-BADMINTON V3.7 – PRÜFBERICHT
-Bestanden (JavaScript-VM): V3.6-Regressionsprüfungen, Rollen, Einzel/Doppel, Aufschlag, Ass/Netzfehler, Rückgängig, Import mehrerer Dateien, Duplikate, abweichende Fassungen, V3.5-Backup, Bewertung, Schüler-Lehrkraft-Isolation.
-Neu: Geometrie-Hinweis (keine automatische Klassifikation), Aufschlag nicht als Rückschlag klassifiziert, unabhängige Zuordnung/Zählung, Punktestand unverändert, Änderung der gezählten Schlagart und Rückgängig, Schlagpaarstatistik, nummerierte Karte im HTML, JSON-Export/Import und Teilnehmerzuordnung, importierte Beobachtungen schreibgeschützt, Lehrerwerte unverändert, CSV-Daten.
-Nicht getestet: reale iPads, Bildschirmgröße/Touch, Print-Paginierung der ergänzten Spielberichte, Offline-Cache und echte Dateiübertragung. Chromium-Installation nicht ausführbar. Die Zusatzstatistik kann den PDF-Bericht bei vielen Daten verlängern.
+BADMINTON V3.8 – PRÜFBERICHT
+Automatisierte JavaScript-Tests bestanden: neue individuelle Trainingsempfehlungen, Mindestbelege, Ausschluss nicht zuordenbarer Doppeldaten; bisherige Rollen, Einzel/Doppel, Schlagfolgen/Ballkarte, JSON-Einzelimporte, Alt-Backups, Bewertung und Isolation privater Lehrkraftdaten.
+Trainingsimpulse sind keine validierten Diagnosen oder automatisch erzeugten Schulnoten. Kein neuer WLAN-Server. 
+Noch auf realen Geräten zu testen: Bedienoberfläche, PDF-Druck, lokaler Offlinebetrieb und Dateifreigabe. 

@@ -1,4 +1,8 @@
-BADMINTON | PRÜFUNGSSTUDIO V3.7
+BADMINTON | PRÜFUNGSSTUDIO V3.8
+
+NEU IN V3.8 – INDIVIDUELLE TRAININGSEMPFEHLUNGEN
+Beobachtungsbasierte Übungsimpulse in Spielanalyse und Lernentwicklung. Keine automatische Schulnote. Siehe Ergaenzung-V3.8.txt.
+
 
 NEU IN V3.7 – SCHLAGFOLGEN
 Ballpositionen wie bisher erfassen; nach dem Punkt Schlagfolge zuordnen. Nummerierte Ballkarte, Vorschläge ohne automatische Klassifikation, optional mitzählen (bei bereits erfassten Schlägen nicht aktivieren). JSON, CSV und PDF enthalten die ergänzenden Daten. Einzelspiel-Vergleich für Lernentwicklung. Siehe Ergaenzung-V3.7.txt.
@@ -12,13 +16,13 @@ Router, Internet, SIM oder QR-Code. Alle Arbeitsdaten verbleiben
 im Browser des jeweiligen Geräts. Dateien werden nur auf ausdrückliche
 Aktion hin exportiert und anschließend über einen selbst gewählten Weg geteilt.
 
-V3.6 -> V3.7 / GITHUB
+V3.7 -> V3.8 / GITHUB
 1. Vor dem Update in V3.5 für jeden benutzten Arbeitsbereich eine vollständige
    JSON-Sicherung herunterladen. Sicherstellen, dass die Datei tatsächlich
    vorhanden ist. Private Sicherungen nicht auf GitHub hochladen.
 2. ZIP vollständig entpacken; alle enthaltenen Programmdateien im bisherigen
    GitHub-Pages-Verzeichnis ersetzen. Dieselbe Adresse beibehalten.
-3. Online neu öffnen und ggf. erneut laden. V3.7 unten kontrollieren. Die
+3. Online neu öffnen und ggf. erneut laden. V3.8 unten kontrollieren. Die
    getrennten lokalen V3.5-Arbeitsbereiche werden weiterverwendet.
 4. Vor der Sporthalle mit ausgeschaltetem Internet den Neustart testen.
    Die App kann den Cache-Status prüfen; ein erfolgreicher Flugmodus-Test
