@@ -1,0 +1,72 @@
+Badminton-V3.9
+Ergänzung zur Bedienungsanleitung
+DE
+
+Aktualisierung und Datenschutz
+Vor dem Update Lehrkraft- und Schüler-Arbeitsbereich getrennt als JSON sichern. GitHub: Webdateien aus dem neuen ZIP im bisherigen Repository ersetzen, online neu laden, V3.9 prüfen. Schülerdaten und Sicherungen nicht hochladen. Austausch bleibt über gezielt ausgewählte Schülerbeobachtungen als JSON, z. B. Schul-Teams, OneDrive, E-Mail oder AirDrop.
+
+Bedienung
+Kompakte Navigationsleiste und einheitliche Schaltflächen, mehr Platz für Spielfeld und Schlagzählung. Auf dem Tablet möglichst Querformat nutzen. Während eines Ballwechsels Positionen erfassen; Schlagarten können anschließend zugeordnet werden, wenn sicher beobachtet. Unklare Schläge nicht raten.
+
+Aufschlag-Prüfung
+Teilnehmer auswählen. Versuche und Wertung einstellen öffnen. Kurzer und langer Aufschlag lassen sich separat einstellen: 1 bis 60 Versuche, davon die gewünschte Anzahl der besten Versuche. Standard bleibt 14/10. 0 bis 2 Punkte pro Versuch; Maximum = doppelte Anzahl gewerteter Versuche. Eine laufende Serie erst sichern und neu beginnen, bevor ihre Einstellungen geändert werden. Die Regeln jeder gespeicherten Serie bleiben erhalten. Nur vollständige Serien ergeben eine endgültige Prüfungswertung; Lernentwicklung vergleicht Prozentwerte.
+
+Individuelle Trainingsempfehlung
+Spielanalyse und individueller Lernverlauf nutzen gezählte Schlagarten, beobachtete Feldbereiche, Rückschlagsicherheit, Tiefen-/Breitenwechsel und zugeordnete Schlagfolgen. Die Vorschläge nennen konkrete Übungsaufgaben und die beobachteten Daten. Bei wenig Daten bleiben Aussagen zurückhaltend. Zählung und Positionskarte zeigen keine sichere Technikdiagnose. Keine automatische Schulnote.
+
+PDF und Tests
+Die ergänzende Statistik hat einen wiederholbaren Tabellenkopf; Zeilen sollen nicht auseinanderbrechen. PDF-Druck und Bedienung bitte auf dem Schul-iPad prüfen. Automatisiert getestet wurden variable Kurz-/Langserien, Speicherung, JSON-Import und Rollen-/Notentrennung. Alte Serien bleiben 14/10. Lehrerdaten werden nicht an Schülergeräte übertragen.
+Badminton-V3.9
+Complemento ao manual
+PT-BR
+
+Atualização e privacidade
+Antes de atualizar, salve separadamente os espaços professor/aluno em JSON. GitHub: substitua os arquivos web no repositório, recarregue on-line e confira V3.9. Não publique dados nem backups. Compartilhe apenas observações selecionadas dos alunos via JSON por Teams, OneDrive, e-mail escolar ou AirDrop.
+
+Operação
+Navegação e botões compactos, mais espaço para quadra e contagem. Use o tablet na horizontal. Durante a troca de bolas, registre posições; depois associe golpes realmente observados. Não invente golpes incertos.
+
+Teste de saque
+Selecione participante. Abra configuração de tentativas e pontuação. Saques curtos e longos separadamente: 1 a 60 tentativas, escolha quantas melhores contar. Padrão 14/10. Cada tentativa vale de 0 a 2; máximo = dobro das tentativas contadas. Salve a série e inicie outra antes de alterar regras. Cada série salva mantém suas regras. Só séries completas geram nota final de saque; evolução compara percentuais.
+
+Recomendação individual
+Análise e evolução usam contagem de golpes, zonas, segurança de devolução, variação lateral e de profundidade e sequências classificadas. Sugestões apresentam exercícios e evidências; com poucos dados, cautela. Contagem/mapa não diagnosticam técnica. Não é nota automática.
+
+PDF e testes
+A tabela complementar repete cabeçalho e evita dividir linhas. Confira impressão e operação no iPad. Testes automatizados verificaram séries variáveis, armazenamento, JSON e isolamento de papéis/notas. Séries antigas preservam 14/10. Dados do professor não são transmitidos aos alunos.
+Badminton-V3.9
+Complément au manuel
+FR
+
+Mise à jour et confidentialité
+Sauvegardez séparément les espaces enseignant et élève en JSON. GitHub : remplacez les fichiers web du dépôt, rechargez en ligne et vérifiez V3.9. Ne publiez pas de données ou de sauvegardes. Échange limité aux observations d’élèves sélectionnées, en JSON via Teams, OneDrive, courriel scolaire ou AirDrop.
+
+Utilisation
+Navigation et boutons compacts, davantage de place pour le terrain et le comptage. Utilisez la tablette en paysage. Saisissez les positions durant l’échange ; associez ensuite les frappes réellement observées. Ne devinez pas une frappe incertaine.
+
+Épreuve de service
+Choisissez un participant. Ouvrez le réglage essais et barème. Services courts et longs séparés : 1 à 60 essais, choix des meilleurs à compter. Standard 14/10. De 0 à 2 points par essai ; maximum = deux fois le nombre retenu. Enregistrez puis démarrez une nouvelle série avant de changer les règles. Chaque série conserve son barème. Seules les séries complètes donnent un résultat définitif ; progression en pourcentages.
+
+Conseils individuels
+Analyse et progression utilisent comptage, zones, sécurité de retour, variation de profondeur/largeur et séquences identifiées. Exercices concrets et données observées ; prudence avec peu de données. Le comptage et la carte ne diagnostiquent pas la technique. Aucune note automatique.
+
+PDF et tests
+Le tableau complémentaire répète son en-tête et évite les lignes coupées. Vérifiez impression et utilisation sur iPad. Tests automatisés : séries variables, stockage, JSON, isolation rôles/notes. Anciennes séries 14/10. Les données enseignant ne sont pas transmises aux appareils élèves.
+Badminton-V3.9
+User guide supplement
+EN-GB
+
+Update and privacy
+Before updating, export separate JSON backups for teacher and pupil workspaces. On GitHub replace the web files in the existing repository, reload online and check V3.9. Never publish pupil data or backups. Transfer selected pupil observations only as JSON using school Teams, OneDrive, email or AirDrop.
+
+Usability
+Compact navigation and consistent buttons leave more room for the court and shot recording. Use landscape on tablets if possible. Record shuttle positions during a rally; assign actual observed shot types afterwards. Do not guess uncertain shots.
+
+Serve assessment
+Select a participant and open Set attempts and scoring. Set short and long serves independently: 1–60 attempts and how many best attempts count. Default 14/10. Each attempt scores 0–2; maximum = twice the number counted. Save and start a new series before changing rules. Each saved series keeps its rules. Final serve assessment requires completion; learning progress compares percentages.
+
+Individual practice recommendations
+Analysis and learning progress use counted shot types, observed zones, return reliability, depth/width changes and assigned shot sequences. Specific drills include observed evidence; limited data warrants caution. Counts and maps cannot diagnose technique. No automatic school grade.
+
+PDF and testing
+The additional statistics table repeats its heading and avoids splitting rows. Check printing and usability on the school iPad. Automated tests checked variable series, storage, JSON and role/grade isolation. Old series retain 14/10. Teacher data are not transmitted to pupil devices.

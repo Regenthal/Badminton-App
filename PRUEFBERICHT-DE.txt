@@ -1,4 +1,4 @@
-BADMINTON V3.8 – PRÜFBERICHT
-Automatisierte JavaScript-Tests bestanden: neue individuelle Trainingsempfehlungen, Mindestbelege, Ausschluss nicht zuordenbarer Doppeldaten; bisherige Rollen, Einzel/Doppel, Schlagfolgen/Ballkarte, JSON-Einzelimporte, Alt-Backups, Bewertung und Isolation privater Lehrkraftdaten.
-Trainingsimpulse sind keine validierten Diagnosen oder automatisch erzeugten Schulnoten. Kein neuer WLAN-Server. 
-Noch auf realen Geräten zu testen: Bedienoberfläche, PDF-Druck, lokaler Offlinebetrieb und Dateifreigabe. 
+BADMINTON V3.9 – PRÜFBERICHT (28.12.2026)
+Automatisierte JavaScript-Tests bestanden: variable kurze/lange Aufschlagserien, Maximalpunkte, JSON-Austausch, 14/10-Altdaten, Tabellenkopf im PDF-HTML. Beobachtungs- und Trainingsdaten, Mindestbelege, Einzel/Doppel, Schlagfolgen, Ballkarte, Rückgängig, Rollen, Alt-Backups, Import-Dubletten und private Lehrkraftdaten wurden in Regressionstests geprüft.
+Trainingsimpulse sind keine Technikdiagnosen und keine automatisch erzeugten Schulnoten.
+Noch auf realen Geräten zu testen: modernisierte Bedienoberfläche und Touchbedienung, PDF-Seitenumbrüche, Offlinebetrieb und Dateifreigabe. Kein neuer WLAN-Server.

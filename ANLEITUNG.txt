@@ -1,4 +1,7 @@
-BADMINTON | PRÜFUNGSSTUDIO V3.8
+BADMINTON | PRÜFUNGSSTUDIO V3.9
+
+NEU IN V3.9
+Kompaktere Bedienung; Aufschlag-Versuchsanzahl und Anzahl gewerteter Versuche separat einstellbar (Standard 14/10); erweiterte Trainingsempfehlungen, wiederholbare Tabellenüberschriften. Siehe Ergaenzung-V3.9.txt.
 
 NEU IN V3.8 – INDIVIDUELLE TRAININGSEMPFEHLUNGEN
 Beobachtungsbasierte Übungsimpulse in Spielanalyse und Lernentwicklung. Keine automatische Schulnote. Siehe Ergaenzung-V3.8.txt.
