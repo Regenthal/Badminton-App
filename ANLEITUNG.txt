@@ -1,6 +1,6 @@
-BADMINTON | PRÜFUNGSSTUDIO V3.9
+BADMINTON | PRÜFUNGSSTUDIO V4.0
 
-NEU IN V3.9
+NEU IN V4.0
 Kompaktere Bedienung; Aufschlag-Versuchsanzahl und Anzahl gewerteter Versuche separat einstellbar (Standard 14/10); erweiterte Trainingsempfehlungen, wiederholbare Tabellenüberschriften. Siehe Ergaenzung-V3.9.txt.
 
 NEU IN V3.8 – INDIVIDUELLE TRAININGSEMPFEHLUNGEN
@@ -110,3 +110,7 @@ oder öffentlich weitergeben. Bei einer älteren Sicherung ohne Arbeitsbereich
 vor Import ausdrücklich prüfen, zu wem sie gehört. Ein neuer Dateiexport
 wird niemals automatisch an Teams/OneDrive versandt. Noten bei Bedarf
 gezielt als PDF über schulisch zugelassene Wege weitergeben.
+
+NEU: Ergaenzung-V4.0.txt lesen.
+
+NEU: Ergaenzung-V4.0.txt lesen.

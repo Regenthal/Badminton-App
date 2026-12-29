@@ -1,4 +1,9 @@
-BADMINTON V3.9 – PRÜFBERICHT (28.12.2026)
-Automatisierte JavaScript-Tests bestanden: variable kurze/lange Aufschlagserien, Maximalpunkte, JSON-Austausch, 14/10-Altdaten, Tabellenkopf im PDF-HTML. Beobachtungs- und Trainingsdaten, Mindestbelege, Einzel/Doppel, Schlagfolgen, Ballkarte, Rückgängig, Rollen, Alt-Backups, Import-Dubletten und private Lehrkraftdaten wurden in Regressionstests geprüft.
-Trainingsimpulse sind keine Technikdiagnosen und keine automatisch erzeugten Schulnoten.
-Noch auf realen Geräten zu testen: modernisierte Bedienoberfläche und Touchbedienung, PDF-Seitenumbrüche, Offlinebetrieb und Dateifreigabe. Kein neuer WLAN-Server.
+BADMINTON V4.0 – TESTVERSION · 29.12.2026
+Vor dem Update vollständigen JSON-Export sichern. Das Datenformat und die bisherigen Rollen bleiben gleich.
+Neu:
+- Ruhigere Oberfläche, klarere Auswahl, Touch-Ziele, übersichtlichere Trainingskarten.
+- Beobachtungsabhängige individuelle Platzierungs-, Richtungs- und Rückschlagsprofile, zusätzlich bisherige belegte Empfehlungen. Wenige Daten: Beobachtung statt Technikdiagnose. Keine automatische Benotung. 
+- Ergänzende Statistik im PDF in zwei zusammenhängenden Hälften statt einsamer erster Tabellenzeile auf der vorigen Seite; Tabellenköpfe wiederholbar.
+- Variable Aufschlagserien (Standard 14 Versuche, 10 beste), Auswertung und Im-/Export weiter vorhanden.
+Automatisierte Regressionstests bestanden: Aufschlagserien, Maximalpunkte, JSON-Austausch, 14/10-Altbestand, Tabellenköpfe, Einzel/Doppel, Trainingsschwellen, Schlagfolgen, Ballkarte, Undo, Rollentrennung, Dubletten und private Lehrkraftdaten.
+Noch real prüfen: Touch auf iPad/Lenovo, Druck-PDF mit unterschiedlichen Berichten, Offline-Update und Dateifreigabe; Chromium konnte in dieser Umgebung nicht gestartet werden. Trainingstipps beruhen auf erfassten Spielhandlungen, nicht auf einer gemessenen Schlagtechnik.
